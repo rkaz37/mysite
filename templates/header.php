@@ -1,3 +1,23 @@
+<?php
+    require 'app/functions.php';
+
+    if (isset($_GET['index'])) {
+    redirect('index.php'); // This is your function
+    }
+    if (isset($_GET['about'])) {
+    redirect('index.php'); // This is your function
+    }
+    if (isset($_GET['explore'])) {
+    redirect('index.php'); // This is your function
+    }
+    if (isset($_GET['trend'])) {
+    redirect('index.php'); // This is your function
+    }
+    if (isset($_GET['contact'])) {
+    redirect('index.php'); // This is your function
+    }
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,7 +28,7 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
 
-    <title>Designer HTML5 Template - About Page</title>
+    <title><?php echo getTitle(); ?></title>
 
     <!-- Bootstrap core CSS -->
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -63,19 +83,19 @@ https://templatemo.com/tm-572-designer
             <div class="collapse navbar-collapse" id="navbarNav">
               <ul class="navbar-nav">
                 <li class="nav-item">
-                  <a class="nav-link" href="index.php">Homepage</a>
+                  <a class="nav-link" href="?index=1">Homepage</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link active" href="about.php">About Us</a>
+                  <a class="nav-link active" href="?about=1">About Us</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="explore.php">Explore Work</a>
+                  <a class="nav-link" href="?explore=1">Explore Work</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="trending.php">Trending</a>
+                  <a class="nav-link" href="?trend=1">Trending</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="contact.php">Contact Us</a>
+                  <a class="nav-link" href="?contact=1">Contact Us</a>
                 </li>
               </ul>
             </div>
