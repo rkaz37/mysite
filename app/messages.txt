@@ -1,0 +1,22 @@
+--------------------------
+Meno: sdasdsad
+Email: dasdasd@dasdas
+Správa: sadasda
+Dátum: 2026-04-02 23:38:14
+--------------------------
+Meno: asdsad
+Email: dasdsa@dasdasdsa
+Správa: sdasdas
+Dátum: 2026-04-02 23:38:27
+--------------------------
+Meno: dsads
+Email: dasda@dasdas
+Správa: sdasdsa
+Dátum: 2026-04-02 23:38:55
+--------------------------
+Meno: asdasd
+Priezvisko: asdasda
+Email: sdasda2@dsadsad
+Subject: asdasd
+Správa: asdasdsa
+Dátum: 2026-04-02 23:42:42

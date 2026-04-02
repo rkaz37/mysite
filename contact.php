@@ -1,5 +1,7 @@
 <?php
     include 'templates/header.php';
+    require_once 'app/functions.php';
+    saveMessage();
 ?>
 
     <div class="page-banner change-name">
@@ -36,7 +38,7 @@
                 <div class="contact-page-form">
                     <div class="row">
                         <div class="col-lg-6 align-self-center">
-                            <form id="contact" action="" method="post">
+                            <form id="contact" action="" method="POST">
                                 <div class="row">
                                     <div class="col-lg-12">
                                         <div class="section-heading">
@@ -44,10 +46,10 @@
                                         </div>
                                     </div>
                                     <div class="col-lg-6">                 
-                                        <input name="first-name" type="text" id="first-name" placeholder="First Name*" required="">               
+                                        <input name="name" type="text" id="name" placeholder="First Name*" required="">               
                                     </div>
                                     <div class="col-lg-6">                
-                                        <input name="last-name" type="text" id="last-name" placeholder="Last Name*" required="">                           
+                                        <input name="lastname" type="text" id="lastname" placeholder="Last Name*" required="">                           
                                     </div>
                                     <div class="col-lg-6">                       
                                         <input name="email" type="text" id="email" pattern="[^ @]*@[^ @]*" placeholder="Your Email" required="">                        

@@ -5,16 +5,16 @@
     redirect('index.php'); // This is your function
     }
     if (isset($_GET['about'])) {
-    redirect('index.php'); // This is your function
+    redirect('about.php'); // This is your function
     }
     if (isset($_GET['explore'])) {
-    redirect('index.php'); // This is your function
+    redirect('explore.php'); // This is your function
     }
     if (isset($_GET['trend'])) {
-    redirect('index.php'); // This is your function
+    redirect('trending.php'); // This is your function
     }
     if (isset($_GET['contact'])) {
-    redirect('index.php'); // This is your function
+    redirect('contact.php'); // This is your function
     }
 ?>
 
