@@ -56,26 +56,26 @@ https://templatemo.com/tm-572-designer
 
       <nav class="main-navigation navbar navbar-expand-lg navbar-light">
           <div class="container">
-            <a class="navbar-brand" href="index.html"><img src="assets/images/white-logo.png" alt=""></a>
+            <a class="navbar-brand" href="index.php"><img src="assets/images/white-logo.png" alt=""></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
               <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
               <ul class="navbar-nav">
                 <li class="nav-item">
-                  <a class="nav-link" href="index.html">Homepage</a>
+                  <a class="nav-link" href="index.php">Homepage</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="about.html">About Us</a>
+                  <a class="nav-link" href="about.php">About Us</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="explore.html">Explore Work</a>
+                  <a class="nav-link" href="explore.php">Explore Work</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link active" href="trending.html">Trending</a>
+                  <a class="nav-link active" href="trending.php">Trending</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="contact.html">Contact Us</a>
+                  <a class="nav-link" href="contact.php">Contact Us</a>
                 </li>
               </ul>
             </div>
@@ -109,8 +109,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Interior Design</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Minimal Design Interior</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Minimal Design Interior</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -125,8 +125,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Exterior Design</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Minimal Design Exterior</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Minimal Design Exterior</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -141,8 +141,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Bedroom Design</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Bedroom Design Interior</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Bedroom Design Interior</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -157,8 +157,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Little Bungalow</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Minimal Bungalow Interior</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Minimal Bungalow Interior</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -173,8 +173,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Tea Table Design</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Tea Table Interior</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Tea Table Interior</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -189,8 +189,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Interior Bed Design</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Minimal Bedroom Interior</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Minimal Bedroom Interior</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -205,8 +205,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">White Theme Interior</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>White Theme Bedroom</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>White Theme Bedroom</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -221,8 +221,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Specific Interior Design</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Specific Design Interior</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Specific Design Interior</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -237,8 +237,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Another Interior Design</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Minimal Design Interior</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Minimal Design Interior</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -253,8 +253,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Circle Mirror Room</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Circle Mirror Interior</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Circle Mirror Interior</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -269,8 +269,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Exterior Decor</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Minimal Exterior Decor</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Minimal Exterior Decor</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>
@@ -285,8 +285,8 @@ https://templatemo.com/tm-572-designer
                                 <span class="banner">Glass Table Design</span>
                                 <div class="hover-effect">
                                     <div class="inner-content">
-                                        <a href="explore.html"><h4>Glass Table Design</h4></a>
-                                        <a class="icon" href="explore.html"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                                        <a href="explore.php"><h4>Glass Table Design</h4></a>
+                                        <a class="icon" href="explore.php"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">
                                             <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"/>
                                         </svg></a>
                                     </div>

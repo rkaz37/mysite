@@ -55,26 +55,26 @@ https://templatemo.com/tm-572-designer
 
       <nav class="main-navigation navbar navbar-expand-lg navbar-light">
           <div class="container">
-            <a class="navbar-brand" href="index.html"><img src="assets/images/white-logo.png" alt=""></a>
+            <a class="navbar-brand" href="index.php"><img src="assets/images/white-logo.png" alt=""></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
               <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
               <ul class="navbar-nav">
                 <li class="nav-item">
-                  <a class="nav-link active" href="index.html">Homepage</a>
+                  <a class="nav-link active" href="index.php">Homepage</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="about.html">About Us</a>
+                  <a class="nav-link" href="about.php">About Us</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="explore.html">Explore Work</a>
+                  <a class="nav-link" href="explore.php">Explore Work</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="trending.html">Trending</a>
+                  <a class="nav-link" href="trending.php">Trending</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="contact.html">Contact Us</a>
+                  <a class="nav-link" href="contact.php">Contact Us</a>
                 </li>
               </ul>
             </div>
@@ -188,7 +188,7 @@ https://templatemo.com/tm-572-designer
                                           January 22, 2022
                                       </span>
                                       <h6>
-                                          <a href="explore.html">
+                                          <a href="explore.php">
                                               The Waterfront Cafe and Restaurant
                                               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
                                                   <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
@@ -219,7 +219,7 @@ https://templatemo.com/tm-572-designer
                                           January 20, 2022
                                       </span>
                                       <h6>
-                                          <a href="explore.html">
+                                          <a href="explore.php">
                                               Home Land Port Canaveral Suites
                                               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
                                                   <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
@@ -250,7 +250,7 @@ https://templatemo.com/tm-572-designer
                                           January 18, 2022
                                       </span>
                                       <h6>
-                                          <a href="explore.html">
+                                          <a href="explore.php">
                                               Hallandale Beach Motel Design
                                               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
                                                   <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
@@ -281,7 +281,7 @@ https://templatemo.com/tm-572-designer
                                           January 16, 2022
                                       </span>
                                       <h6>
-                                          <a href="explore.html">
+                                          <a href="explore.php">
                                               Interior for Marina Beach Resort
                                               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
                                                   <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
